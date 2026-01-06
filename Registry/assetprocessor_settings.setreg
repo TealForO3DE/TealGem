@@ -1,0 +1,18 @@
+{
+    "Amazon": {
+        "AssetProcessor": {
+            "Settings": {
+                "ScanFolder TealGem/Assets": {
+                    "watch": "@GEMROOT:TealGem@/Assets",
+                    "recursive": 1,
+                    "order": 101
+                },
+                "ScanFolder TealGem/Registry": {
+                    "watch": "@GEMROOT:TealGem@/Registry",
+                    "recursive": 1,
+                    "order": 102
+                }
+            }
+        }
+    }
+}
